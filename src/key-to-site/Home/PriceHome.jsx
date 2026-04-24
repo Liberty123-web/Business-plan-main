@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import Img5 from '../Images/Img5.png'; 
+import Img5 from '../Images/img5.png'; 
 
 function PriceHome() {
     return (

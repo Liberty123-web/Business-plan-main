@@ -1,4 +1,4 @@
-import img4 from '../Images/Img4.png'
+import img4 from '../Images/img4.png'
 import { Link } from "react-router-dom";
 
 function ServiceHome() {

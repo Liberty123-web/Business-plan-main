@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
-import Img2 from '../Images/Img2.png';
-import Img3 from '../Images/Img3.png';
+import Img2 from '../Images/img2.png';
+import Img3 from '../Images/img3.png';
 
 function AboutHome() {
   return (

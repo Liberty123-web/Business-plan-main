@@ -1,4 +1,4 @@
-import img1 from '../Images/Img1.png'
+import img1 from '../Images/img1.png'
 
 function Hemo() {
     return (
