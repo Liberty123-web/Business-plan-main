@@ -7,5 +7,5 @@ export default defineConfig({
   plugins: [react(),
     tailwindcss(),
   ],
-  base: "/Business-plan/"
+  base: "/Business-plan-main/"
 })
