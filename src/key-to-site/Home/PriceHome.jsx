@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import Img5 from '../Images/img5.png'; 
 
-function PriceHome() {
+function pricehome() {
     return (
         <section className="flex w-full h-auto flex-col justify-center items-center ">
 
@@ -110,4 +110,4 @@ function PriceHome() {
     );
 }
 
-export default PriceHome;
+export default pricehome;

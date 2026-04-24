@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import Img2 from '../Images/img2.png';
 import Img3 from '../Images/img3.png';
 
-function AboutHome() {
+function abouthome() {
   return (
     <div className="w-full flex flex-col gap-20 justify-center items-center py-20 px-4">
 
@@ -76,4 +76,4 @@ function AboutHome() {
   )
 }
 
-export default AboutHome;
+export default abouthome;

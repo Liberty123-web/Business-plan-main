@@ -6,10 +6,10 @@ import Services from './key-to-site/Service/Service.jsx';
 import Pricing from './key-to-site/Price/Pricing.jsx';
 import Contact from './key-to-site/Contact/Contact.jsx';
 
-import AboutHome from './key-to-site/Home/AboutHome.jsx';
-import ServiceHome from './key-to-site/Home/ServiceHome.jsx';
-import PriceHome from './key-to-site/Home/PriceHome.jsx';
-import FootHome from './key-to-site/Home/FootHome.jsx';
+import AboutHome from './key-to-site/Home/abouthome.jsx';
+import ServiceHome from './key-to-site/Home/servicehome.jsx';
+import PriceHome from './key-to-site/Home/pricehome.jsx';
+import FootHome from './key-to-site/Home/foothome.jsx';
 import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 
 function App() {
