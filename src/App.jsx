@@ -10,7 +10,7 @@ import AboutHome from './key-to-site/Home/AboutHome.jsx';
 import ServiceHome from './key-to-site/Home/ServiceHome.jsx';
 import PriceHome from './key-to-site/Home/PriceHome.jsx';
 import FootHome from './key-to-site/Home/FootHome.jsx';
-import { BrowserRouter as Router, Routes, Route, HashRouter } from 'react-router-dom'
+import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 
 function App() {
 
@@ -30,7 +30,6 @@ function App() {
               <AboutHome />
               <ServiceHome />
               <PriceHome />
-              <FootHome />
             </>
           } />
 
@@ -40,8 +39,7 @@ function App() {
           <Route path="/contact" element={<Contact />} />
         </Routes>
 
-
-
+        <FootHome />
 
       </Router>
     </>
