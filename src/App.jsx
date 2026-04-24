@@ -1,7 +1,7 @@
 import './App.css'
 import Navbar from './key-to-site/Navbar/Navbar.jsx';
 import Hemo from './key-to-site/Home/Home.jsx'; // Verify if file is Hemo.jsx or Home.jsx
-import About from './key-to-site/About/About.jsx'; 
+import About from './key-to-site/About/About.jsx';
 import Services from './key-to-site/Service/Service.jsx';
 import Pricing from './key-to-site/Price/Pricing.jsx';
 import Contact from './key-to-site/Contact/Contact.jsx';
@@ -30,7 +30,7 @@ function App() {
               <AboutHome />
               <ServiceHome />
               <PriceHome />
-
+              <FootHome />
             </>
           } />
 
@@ -40,7 +40,7 @@ function App() {
           <Route path="/contact" element={<Contact />} />
         </Routes>
 
-        <FootHome />
+
 
 
       </Router>
