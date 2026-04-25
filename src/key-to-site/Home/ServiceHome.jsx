@@ -1,7 +1,7 @@
 import img4 from '../Images/img4.png'
 import { Link } from "react-router-dom";
 
-function servicehome() {
+function Servicehome() {
     return (
         <>
             <section className="servicspot flex flex-col justify-center items-center w-full mb-10">
@@ -84,4 +84,4 @@ function servicehome() {
     );
 }
 
-export default servicehome;
+export default Servicehome;

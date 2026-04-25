@@ -2,6 +2,7 @@
   "name": "business-plan",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://liberty123-web.github.io/Business-plan-main/",
   "type": "module",
   "scripts": {
     "dev": "vite",

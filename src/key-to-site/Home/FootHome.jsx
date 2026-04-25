@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-function foothome() {
+function Foothome() {
     return (
         <section className="w-full h-auto flex flex-col bg-black justify-center items-center px-4">
 
@@ -61,4 +61,4 @@ function foothome() {
     )
 }
 
-export default foothome;
+export default Foothome;
